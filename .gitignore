@@ -11,4 +11,6 @@ uploads/
 reports/
 node_modules/
 dist/
+coverage/
+*.tsbuildinfo
 .ruff_cache/
